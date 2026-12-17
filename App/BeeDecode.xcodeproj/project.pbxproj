@@ -1,0 +1,383 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		41AF97ABF266F40C664B71CC /* BeeConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B479DFC9D472F11C822DF71C /* BeeConnection.swift */; };
+		4A3887B6990F2F6852FE71F5 /* BeeDecodeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 132A7AB0A9A0DB74E8891712 /* BeeDecodeCore */; };
+		57B491C459723AA705CDB047 /* BeeCA2.pem in Resources */ = {isa = PBXBuildFile; fileRef = 8065E119743DB1C6B56FFC0C /* BeeCA2.pem */; };
+		B6FE08A5183AAB338CFAB96A /* BeeDecodeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF83F5635E3F7EB483FA9D4B /* BeeDecodeApp.swift */; };
+		C065A2E7BA29E4626FEB8D17 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 601D599CD7CF836D40C09970 /* ContentView.swift */; };
+		CA7A013D7EB2CAFF1BB4643D /* BeeKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C698B585542A9FC054AEA25 /* BeeKeyStore.swift */; };
+		CBD1AA66EAA9E6C248EB4385 /* BeeCA1.pem in Resources */ = {isa = PBXBuildFile; fileRef = A10FA90BA23A92015462F000 /* BeeCA1.pem */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		34F56FE16D80C3D995CED9AE /* BeeDecode-public */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "BeeDecode-public"; path = ..; sourceTree = SOURCE_ROOT; };
+		5C698B585542A9FC054AEA25 /* BeeKeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeeKeyStore.swift; sourceTree = "<group>"; };
+		601D599CD7CF836D40C09970 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8065E119743DB1C6B56FFC0C /* BeeCA2.pem */ = {isa = PBXFileReference; path = BeeCA2.pem; sourceTree = "<group>"; };
+		808E45F7A435419EFDFC4CDA /* BeeDecode.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BeeDecode.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10FA90BA23A92015462F000 /* BeeCA1.pem */ = {isa = PBXFileReference; path = BeeCA1.pem; sourceTree = "<group>"; };
+		B479DFC9D472F11C822DF71C /* BeeConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeeConnection.swift; sourceTree = "<group>"; };
+		DF83F5635E3F7EB483FA9D4B /* BeeDecodeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeeDecodeApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAC42E45D934723676972599 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A3887B6990F2F6852FE71F5 /* BeeDecodeCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4901023CF024CC8701AB1CF0 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				34F56FE16D80C3D995CED9AE /* BeeDecode-public */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		830CD7A9C5C5C436039CB4A9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				808E45F7A435419EFDFC4CDA /* BeeDecode.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CD2F1A7F1637941CF1E2D566 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B479DFC9D472F11C822DF71C /* BeeConnection.swift */,
+				DF83F5635E3F7EB483FA9D4B /* BeeDecodeApp.swift */,
+				5C698B585542A9FC054AEA25 /* BeeKeyStore.swift */,
+				601D599CD7CF836D40C09970 /* ContentView.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		D1D0E37CB2A93A41567F9665 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A10FA90BA23A92015462F000 /* BeeCA1.pem */,
+				8065E119743DB1C6B56FFC0C /* BeeCA2.pem */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DCCEAAE18051836AA8AE83C5 = {
+			isa = PBXGroup;
+			children = (
+				4901023CF024CC8701AB1CF0 /* Packages */,
+				D1D0E37CB2A93A41567F9665 /* Resources */,
+				CD2F1A7F1637941CF1E2D566 /* Sources */,
+				830CD7A9C5C5C436039CB4A9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		629057F1E5D5DCD66CBF6FFA /* BeeDecode */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A41E070E28ADB09C72A449A3 /* Build configuration list for PBXNativeTarget "BeeDecode" */;
+			buildPhases = (
+				E199D7A753DCB1EE515B2533 /* Sources */,
+				D1B30D0C5427AAF908126B8E /* Resources */,
+				AAC42E45D934723676972599 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BeeDecode;
+			packageProductDependencies = (
+				132A7AB0A9A0DB74E8891712 /* BeeDecodeCore */,
+			);
+			productName = BeeDecode;
+			productReference = 808E45F7A435419EFDFC4CDA /* BeeDecode.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		486A515711AC7FD743DC3D66 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					629057F1E5D5DCD66CBF6FFA = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A270268457471FB82CAD5A21 /* Build configuration list for PBXProject "BeeDecode" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DCCEAAE18051836AA8AE83C5;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				37C5820072CFF40B4E7B14FB /* XCLocalSwiftPackageReference "..//" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 830CD7A9C5C5C436039CB4A9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				629057F1E5D5DCD66CBF6FFA /* BeeDecode */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D1B30D0C5427AAF908126B8E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CBD1AA66EAA9E6C248EB4385 /* BeeCA1.pem in Resources */,
+				57B491C459723AA705CDB047 /* BeeCA2.pem in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E199D7A753DCB1EE515B2533 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41AF97ABF266F40C664B71CC /* BeeConnection.swift in Sources */,
+				B6FE08A5183AAB338CFAB96A /* BeeDecodeApp.swift in Sources */,
+				CA7A013D7EB2CAFF1BB4643D /* BeeKeyStore.swift in Sources */,
+				C065A2E7BA29E4626FEB8D17 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2D883FA00B152EDC35C5B77F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Connect to your Bee Eclipse and receive its audio directly over Bluetooth.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wgj.BeeDecode;
+				PRODUCT_NAME = "Bee Decode";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		9C8DE15133DEAEA7A6B945BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B0AE1D282BACB87FC5A1D3DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B12E16575F88EABF0B5B98AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Connect to your Bee Eclipse and receive its audio directly over Bluetooth.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wgj.BeeDecode;
+				PRODUCT_NAME = "Bee Decode";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A270268457471FB82CAD5A21 /* Build configuration list for PBXProject "BeeDecode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0AE1D282BACB87FC5A1D3DC /* Debug */,
+				9C8DE15133DEAEA7A6B945BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A41E070E28ADB09C72A449A3 /* Build configuration list for PBXNativeTarget "BeeDecode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B12E16575F88EABF0B5B98AF /* Debug */,
+				2D883FA00B152EDC35C5B77F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		37C5820072CFF40B4E7B14FB /* XCLocalSwiftPackageReference "..//" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "..//";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		132A7AB0A9A0DB74E8891712 /* BeeDecodeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BeeDecodeCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 486A515711AC7FD743DC3D66 /* Project object */;
+}

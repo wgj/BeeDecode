@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+App/Build/
+DerivedData/
+.venv/
+__pycache__/
+*.pyc
+xcuserdata/
+*.xcuserstate
+Tools/private/
+Tools/mitmproxy-ca/
+*.p12
+*.log
